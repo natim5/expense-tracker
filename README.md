@@ -42,7 +42,3 @@ git push -u origin main
 ```
 
 Replace the repository URL with your own. The project can be read and cloned from GitHub without hosting it.
-
-## License
-
-MIT. See [LICENSE](LICENSE).
